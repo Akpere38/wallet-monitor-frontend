@@ -27,7 +27,7 @@ const WhaleMonitor = () => {
   const [authLoading, setAuthLoading] = useState(false);
 
   const { user, logout, isAuthenticated, token, login, signup } = useAuth();
-  const API_BASE_URL = 'http://localhost:5000/api';
+  const API_BASE_URL = 'https://wallet-monitor-backend-production.up.railway.app/api';
 
   // Helper to get authenticated headers
   const getHeaders = () => {
